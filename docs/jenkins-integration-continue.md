@@ -14,25 +14,25 @@
 
 ### 1.1 Tableau de bord Jenkins
 
-![Tableau de bord Jenkins](../preuves/jenkins/01-tableau-de-bord.png)
+![Tableau de bord Jenkins](../preuves/Jenkins/01-tableau-de-bord.png)
 
 > Sur le tableau de bord, on voit le job `Formation_Integration_Continue` avec un dernier succès en vert `#4`.
 
 ### 1.2 Configuration des outils (Gérer Jenkins > Tools)
 
-![Configuration des outils](../preuves/jenkins/02-configuration-outils.png)
+![Configuration des outils](../preuves/Jenkins/02-configuration-outils.png)
 
 > Configuration du JDK et de Maven dans `Gérer Jenkins > Tools`. Aucun mot de passe n'est visible sur cette capture.
 
 ### 1.3 Historique des builds - Échec puis Succès
 
-![Historique des builds](../preuves/jenkins/03-historique-builds.png)
+![Historique des builds](../preuves/Jenkins/03-historique-builds.png)
 
 > Historique des builds : les builds #1, #2, #3 sont en échec (rouge), le build #4 est en succès (vert). Cela montre la correction de l'erreur et le retour au vert.
 
 ### 1.4 Extrait de console du build réussi
 
-![Sortie console build #4](../preuves/jenkins/04-console-succes.png)
+![Sortie console build #4](../preuves/Jenkins/04-console-succes.png)
 [INFO] CONSTRUCTION RÉUSSIE
 [INFO] Temps total : 53,726 s
 [INFO] Terminé le : 2026-12-20T03:33:58+01:00
