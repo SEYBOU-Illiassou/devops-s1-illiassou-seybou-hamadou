@@ -14,7 +14,7 @@
 
 ### 1.1 Tableau de bord Jenkins
 
-![Tableau de bord Jenkins](../preuves/Jenkins/01-tableau-de-bord.png)
+![Tableau de bord Jenkins](https://raw.githubusercontent.com/Illiassou05/devops-s1-illiassou-seybou-hamadou/main/preuves/Jenkins/01-tableau-de-bord.png)
 
 > Sur le tableau de bord, on voit le job `Formation_Integration_Continue` avec un dernier succès en vert `#4`.
 
