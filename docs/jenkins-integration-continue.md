@@ -20,19 +20,25 @@
 
 ### 1.2 Configuration des outils (Gérer Jenkins > Tools)
 
-![Configuration des outils](../preuves/Jenkins/02-configuration-outils.png)
+![Configuration JDK](../preuves/Jenkins/02a-configuration-outils-JDK.png)
+![Configuration Git](../preuves/Jenkins/02b-configuration-outil-Git.png)
+![Configuration Maven](../preuves/Jenkins/02c-configuration-outil-maven.png)
 
-> Configuration du JDK et de Maven dans `Gérer Jenkins > Tools`. Aucun mot de passe n'est visible sur cette capture.
+> Configuration du JDK, de Git et de Maven dans `Gérer Jenkins > Tools`. Aucun mot de passe n'est visible sur ces captures.
 
-### 1.3 Historique des builds - Échec puis Succès
+### 1.3 Historique des builds
 
 ![Historique des builds](../preuves/Jenkins/03-historique-builds.png)
 
-> Historique des builds : les builds #1, #2, #3 sont en échec (rouge), le build #4 est en succès (vert). Cela montre la correction de l'erreur et le retour au vert.
+> Historique des builds : le build #4 est en succès (vert). Cela montre que le build fonctionne.
 
 ### 1.4 Extrait de console du build réussi
 
-![Sortie console build #4](../preuves/Jenkins/04-console-succes.png)
+![Sortie console debut](../preuves/Jenkins/04-console-succes-debut.png)
+![Sortie console fin](../preuves/Jenkins/04-console-succes-fin.png)
+
+> [INFO] CONSTRUCTION RÉUSSIE
+> [INFO] Temps total : 53,726 s
 [INFO] CONSTRUCTION RÉUSSIE
 [INFO] Temps total : 53,726 s
 [INFO] Terminé le : 2026-12-20T03:33:58+01:00
